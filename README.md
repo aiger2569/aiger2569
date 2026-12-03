@@ -1,83 +1,115 @@
+<div align="center">
 
+# Prahlad Kumar Jha
 
----
+**Computer Science Undergraduate · Full-Stack Developer · UI/UX & Game Dev Enthusiast**
 
-# 👋 Hi
+Bhubaneswar, India
 
-💻 **Aspiring Developer | Full-Stack Web Dev | UI/UX Designer | Rookie Game Dev**
-🎮 Gamer | 🎵 Music Lover | ⚔️ Outlast & FNaF Enthusiast
+*Code, create, play, and keep improving.*
 
----
+[LinkedIn](https://linkedin.com/in/prahlad-kumar-jha-b58887285) &nbsp;·&nbsp; [GitHub](https://github.com/aiger2569) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/aiger2596/) &nbsp;·&nbsp; [Email](mailto:p73206264@gmail.com)
 
-## 🚀 About Me
+</div>
 
-* 🌱 Self-taught **Game Developer (in training)**
-* 💡 Skilled in **DSA (Java, C)** & **Full-Stack Development**
-* 🎨 Interested in **UI/UX & creative design**
-* 🕹️ Big fan of immersive gaming experiences
+<br>
 
----
+## ✦ About
 
-## 🛠️ Tech Stack
+I'm a B.Tech Computer Science student at KIIT with a strong foundation in data structures, algorithms and object-oriented programming. I build software with Python, C++, Java and React, and I care about code that is clean, efficient and maintainable.
 
-### **Languages & Frameworks**
+**Currently exploring:** quantitative finance, where mathematics, algorithms and performant code meet.
 
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge\&logo=openjdk\&logoColor=white)
-![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge\&logo=c\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge\&logo=javascript\&logoColor=%23F7DF1E)
-![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge\&logo=react\&logoColor=%2361DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-43853D.svg?style=for-the-badge\&logo=node.js\&logoColor=white)
-![jQuery](https://img.shields.io/badge/jQuery-%230769AD.svg?style=for-the-badge\&logo=jquery\&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-%2300f.svg?style=for-the-badge\&logo=sqlite\&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge\&logo=css3\&logoColor=white)
+## ✦ Strengths
 
----
+| Area | What I bring |
+| :--- | :--- |
+| **CS fundamentals** | DSA, OOP, DBMS, operating systems, computer networks |
+| **Backend and data** | REST APIs, relational schema design, microservice-based applications |
+| **Systems** | Modular C++ architecture and custom memory allocation |
+| **Teamwork** | Agile sprint planning across technical and creative teams |
 
-### **Tools & Concepts**
+## ✦ Selected Work
 
-![Full Stack](https://img.shields.io/badge/Full%20Stack-%23000000.svg?style=for-the-badge\&logo=dev.to\&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20API-%23007396.svg?style=for-the-badge\&logo=fastapi\&logoColor=white)
-![UI/UX](https://img.shields.io/badge/UI%2FUX-%23FF4088.svg?style=for-the-badge\&logo=figma\&logoColor=white)
-![Game Dev](https://img.shields.io/badge/Game%20Dev-%23000000.svg?style=for-the-badge\&logo=unity\&logoColor=white)
+### Universal Medical Fitness App
+`Python` `SQL` `REST APIs`
 
----
+Backend for appointment scheduling and patient data management, with relational schemas, REST endpoints and data serialization tuned for 2G bandwidth constraints.
 
-## 📊 GitHub & Coding Insights
+### 3D RPG Software Engine
+`C++` `OOP` `System Architecture`
 
-| ![](https://github-readme-stats.vercel.app/api?username=aiger2569\&show_icons=true\&theme=radical)               | ![](https://github-readme-stats.vercel.app/api/top-langs/?username=aiger2569\&layout=compact\&theme=radical) |
-| ---------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
-| ![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aiger2569\&theme=radical) | ![](https://github-readme-streak-stats-eight.vercel.app/?user=aiger2569\&theme=radical)                      |
+Modular game engine with narrative scripting decoupled from the render loop and custom memory allocation, holding a steady 30 FPS at 720p.
 
-[![](https://github-readme-activity-graph.vercel.app/graph?username=aiger2569\&theme=react-dark)](https://github.com/ashutosh00710/github-readme-activity-graph)
+## ✦ Toolkit
 
----
+**Languages**<br>
+![Python](https://img.shields.io/badge/Python-1f2328?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-1f2328?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-1f2328?style=flat-square&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-1f2328?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-1f2328?style=flat-square&logo=javascript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-1f2328?style=flat-square&logo=sqlite&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-1f2328?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1f2328?style=flat-square&logo=css&logoColor=white)
 
-## 🧩 LeetCode Stats
+**Frameworks and web**<br>
+![React](https://img.shields.io/badge/React-1f2328?style=flat-square&logo=react&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-1f2328?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-1f2328?style=flat-square&logo=express&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-1f2328?style=flat-square&logo=flutter&logoColor=white)
+![jQuery](https://img.shields.io/badge/jQuery-1f2328?style=flat-square&logo=jquery&logoColor=white)
 
-[![LeetCode Stats](https://leetcard.jacoblin.cool/aiger2596?theme=dark\&font=Source%20Code%20Pro\&ext=contest)](https://leetcode.com/u/aiger2596/)
+**Tools and platforms**<br>
+![Git](https://img.shields.io/badge/Git-1f2328?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-1f2328?style=flat-square&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-1f2328?style=flat-square&logo=linux&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-1f2328?style=flat-square&logo=gnubash&logoColor=white)<br>
+VS Code · Agile / Scrum
 
----
+## ✦ Experience
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=aiger2569&color=blue"/>  
-  <img src="https://img.shields.io/github/followers/aiger2569?label=Followers&style=social"/>  
-  <img src="https://img.shields.io/github/stars/aiger2569?label=Stars&style=social"/>  
-</p>
+**Media & Technical Operations Intern** · Enactus KIIT University<br>
+<sub>Sep 2024 – Apr 2025</sub>
 
----
+- Coordinated digital media delivery across 5 cross-functional projects with 100% on-time delivery
+- Applied Agile methods to plan sprints and track assets
+- Aligned technical and creative teams on requirements and production handoffs
 
-## 🌐 Connect With Me
+## ✦ Education
 
-<p align="center">
-  <a href="https://github.com/aiger2569"><img src="https://img.shields.io/badge/GitHub-%23181717.svg?&style=for-the-badge&logo=github&logoColor=white"/></a>
-  <a href="https://leetcode.com/u/aiger2596/"><img src="https://img.shields.io/badge/LeetCode-%23FFA116.svg?&style=for-the-badge&logo=leetcode&logoColor=white"/></a>
-</p>
+**B.Tech, Computer Science and Engineering** · KIIT, Bhubaneswar<br>
+<sub>Jul 2023 – Present · CGPA 7.92 / 10</sub>
 
----
+## ✦ Certifications
 
-⭐ *“Code, Create, Play, and Keep Improving!”*
+- SAP Certified Backend Developer, SAP Cloud Application Programming Model (2026)
+- Python Essentials 1 and 2, Cisco / OpenEDG (2026)
+- Data Analytics (Basic) and Introduction to Modern AI, Cisco (2026)
 
----
+[Verify on LinkedIn](https://www.linkedin.com/in/prahlad-kumar-jha-b58887285/details/certifications/)
 
+## ✦ Activity
 
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aiger2569&theme=github_dark" alt="GitHub profile summary" width="100%">
+
+<img src="https://github-readme-streak-stats-eight.vercel.app/?user=aiger2569&theme=github-dark-blue&hide_border=true" alt="GitHub streak" width="49%">
+<img src="https://leetcard.jacoblin.cool/aiger2596?theme=dark&ext=contest" alt="LeetCode statistics" width="49%">
+
+</div>
+
+## ✦ Beyond the Code
+
+I take part in college hackathons and coding challenges on LeetCode and Codeforces. Gaming and music keep me inspired, especially immersive horror such as *Outlast* and *Five Nights at Freddy's*.
+
+<div align="center">
+
+<br>
+
+✦ &nbsp; ✦ &nbsp; ✦
+
+<img src="https://komarev.com/ghpvc/?username=aiger2569&color=555555&style=flat-square" alt="Profile views">
+
+</div>
